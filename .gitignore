@@ -1,0 +1,5 @@
+# Simulation binaries and waveform dumps
+*_sim
+*.vcd
+*.vvp
+*.log
